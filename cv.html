@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aleena O G — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #1a1a24;
+      --muted: #5a5a6e;
+      --line: #e2e2ec;
+      --accent: #5b4bdb;
+      --accent-soft: #efecff;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      color: var(--ink);
+      background: #eeeef4;
+      line-height: 1.5;
+      padding: 2rem 1rem 4rem;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      background: #fff;
+      padding: 16mm 15mm;
+      box-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.4);
+    }
+    .head { border-bottom: 3px solid var(--accent); padding-bottom: 1rem; margin-bottom: 1.1rem; }
+    .head h1 {
+      font-family: "Sora", sans-serif; font-size: 2rem; font-weight: 800; letter-spacing: -0.02em;
+      color: var(--ink); line-height: 1.1;
+    }
+    .head .role { color: var(--accent); font-weight: 600; font-size: 1rem; margin: 0.2rem 0 0.55rem; }
+    .contact-row { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; font-size: 0.8rem; color: var(--muted); }
+    .contact-row a { color: var(--muted); text-decoration: none; }
+    .contact-row span::before { content: ""; }
+    .section { margin-bottom: 1.05rem; }
+    .section h2 {
+      font-family: "Sora", sans-serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem;
+      display: flex; align-items: center; gap: 0.6rem;
+    }
+    .section h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+    p, li { font-size: 0.82rem; color: #33333f; }
+    .summary { color: #33333f; text-align: justify; }
+    .skill-group { display: grid; grid-template-columns: 122px 1fr; gap: 0.35rem 0.8rem; margin-bottom: 0.35rem; }
+    .skill-group dt { font-size: 0.76rem; font-weight: 700; color: var(--ink); }
+    .skill-group dd { font-size: 0.78rem; color: #44444f; }
+    .job { margin-bottom: 0.85rem; }
+    .job:last-child { margin-bottom: 0; }
+    .job-top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem; }
+    .job-title { font-family: "Sora", sans-serif; font-size: 0.92rem; font-weight: 700; }
+    .job-date { font-size: 0.74rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
+    .job-company { font-size: 0.8rem; font-weight: 600; color: var(--accent); margin-bottom: 0.3rem; }
+    .job ul { padding-left: 1.05rem; }
+    .job li { margin-bottom: 0.18rem; }
+    .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+    .edu-item { border: 1px solid var(--line); border-radius: 8px; padding: 0.6rem 0.75rem; background: #fafaff; }
+    .edu-item h3 { font-size: 0.82rem; font-weight: 700; }
+    .edu-item p { font-size: 0.75rem; color: var(--muted); }
+    .edu-item .score { font-size: 0.72rem; color: var(--accent); font-weight: 600; margin-top: 0.15rem; }
+    .print-bar {
+      position: fixed; bottom: 1.5rem; right: 1.5rem; display: flex; gap: 0.6rem;
+    }
+    .print-bar button, .print-bar a {
+      display: inline-flex; align-items: center; gap: 0.45rem; cursor: pointer;
+      font-family: "Sora", sans-serif; font-size: 0.85rem; font-weight: 600;
+      padding: 0.75rem 1.2rem; border-radius: 100px; border: none;
+      background: var(--accent); color: #fff; box-shadow: 0 14px 30px -12px rgba(91, 75, 219, 0.8);
+      text-decoration: none;
+    }
+    .print-bar a { background: #fff; color: var(--ink); border: 1px solid var(--line); box-shadow: none; }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; width: auto; min-height: auto; margin: 0; padding: 13mm 14mm; }
+      .print-bar { display: none; }
+      .section { break-inside: avoid; }
+      .job { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="head">
+      <h1>Aleena O G</h1>
+      <p class="role">Software Developer · .NET Developer</p>
+      <div class="contact-row">
+        <span>+91 99614 44398</span>
+        <a href="mailto:ogaleena@gmail.com">ogaleena@gmail.com</a>
+        <a href="https://github.com/aleenagleshin" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/aleena-gleshin" target="_blank" rel="noopener">LinkedIn</a>
+        <span>Kerala, India</span>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>Summary</h2>
+      <p class="summary">
+        .NET Developer with 2+ years of experience developing and maintaining enterprise applications using
+        C#, ASP.NET Core, .NET 6, SQL Server, Dapper, and RESTful APIs. Hands-on experience on a live aviation
+        parts procurement and quoting platform, implementing layered architecture, repository pattern,
+        dependency injection, JWT authentication, and real-time communication using SignalR. Experienced in
+        SQL stored procedure development, external AI API integration, AWS S3, and automated email
+        communications. Familiar with secure application development, database optimization, API testing, and
+        Agile practices. Currently exploring Generative AI and LLM integrations, focused on applying AI within
+        .NET backend systems to build smarter, more efficient applications.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Technical Skills</h2>
+      <dl>
+        <div class="skill-group"><dt>Languages</dt><dd>C#, SQL (T-SQL), JavaScript, TypeScript, HTML5, CSS3</dd></div>
+        <div class="skill-group"><dt>Backend</dt><dd>ASP.NET Core 6.0, .NET 6, ASP.NET MVC, .NET Framework, RESTful Web API, Middleware</dd></div>
+        <div class="skill-group"><dt>Database &amp; Data</dt><dd>SQL Server, Stored Procedures, Dapper, Entity Framework Core, ADO.NET, LINQ, Query Optimization</dd></div>
+        <div class="skill-group"><dt>Architecture</dt><dd>Clean Architecture, Layered &amp; N-Tier, Repository Pattern, Dependency Injection, MVC, OOP</dd></div>
+        <div class="skill-group"><dt>Security &amp; Real-Time</dt><dd>JWT Authentication, SignalR, secure application development</dd></div>
+        <div class="skill-group"><dt>AI &amp; APIs</dt><dd>AI API Integration, External API Integration, REST API Integration</dd></div>
+        <div class="skill-group"><dt>Cloud &amp; Identity</dt><dd>AWS S3, AWS Secrets Manager, Azure Identity</dd></div>
+        <div class="skill-group"><dt>Frontend</dt><dd>Angular, React.js, HTML5, CSS3</dd></div>
+        <div class="skill-group"><dt>Email &amp; Docs</dt><dd>Dynamic HTML Email Templates, Mailjet, PDF Generation (IronPDF)</dd></div>
+        <div class="skill-group"><dt>Tools</dt><dd>Visual Studio, Swagger, Postman, Git, GitLab, Azure DevOps</dd></div>
+        <div class="skill-group"><dt>Methodologies</dt><dd>Agile/Scrum, Version Control, Code Reviews, Debugging &amp; Testing</dd></div>
+        <div class="skill-group"><dt>Academic</dt><dd>MERN Stack (MongoDB, Express.js, React.js, Node.js)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section">
+      <h2>Professional Experience</h2>
+
+      <div class="job">
+        <div class="job-top">
+          <span class="job-title">Software Developer</span>
+          <span class="job-date">Jul 2026 — Present</span>
+        </div>
+        <p class="job-company">Gl Infotech</p>
+        <ul>
+          <li>Worked on a live aviation parts procurement and quoting platform built with ASP.NET Core, following a multi-layered architecture (Presentation, Application Services, Repository, and Data) with Repository Pattern and Dependency Injection.</li>
+          <li>Integrated external AI APIs to develop AI-powered RFQ summary and dashboard summary features for enhanced data insights.</li>
+          <li>Designed and customized dynamic HTML email templates for automated client communications.</li>
+          <li>Wrote and optimized SQL Server stored procedures to support business operations, data retrieval, and application requirements.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <span class="job-title">Software Developer</span>
+          <span class="job-date">Apr 2024 — Jul 2026</span>
+        </div>
+        <p class="job-company">Credencia Enterprise Solutions</p>
+        <ul>
+          <li>Designed and developed RESTful APIs using ASP.NET Core and C# for enterprise applications.</li>
+          <li>Implemented business logic and data validation using Entity Framework Core and LINQ.</li>
+          <li>Integrated backend services with SQL Server for efficient data management.</li>
+          <li>Developed responsive frontend components using Angular.</li>
+          <li>Managed source code using Git and Azure DevOps with a structured branching strategy.</li>
+          <li>Created API documentation using Swagger and performed API testing and validation using Postman.</li>
+          <li>Participated in Agile development processes including sprint planning, daily stand-ups, and code reviews.</li>
+          <li>Collaborated with frontend, QA, and product teams to ensure timely feature delivery.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+      <div class="edu-grid">
+        <div class="edu-item">
+          <h3>Master of Computer Applications (MCA)</h3>
+          <p>University of Calicut · 2022 — 2024</p>
+          <div class="score">CGPA: 8.38</div>
+        </div>
+        <div class="edu-item">
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p>University of Calicut · 2019 — 2022</p>
+          <div class="score">CGPA: 6.7</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="print-bar">
+    <a href="index.html">← Portfolio</a>
+    <button onclick="window.print()">Save as PDF</button>
+  </div>
+</body>
+</html>
