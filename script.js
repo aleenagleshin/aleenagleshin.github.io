@@ -156,6 +156,66 @@
     counters.forEach(function (c) { countObserver.observe(c); });
   }
 
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const finePointer = window.matchMedia("(pointer: fine)").matches;
+
+  const parallaxEls = Array.from(document.querySelectorAll("[data-parallax]"));
+  if (parallaxEls.length && !prefersReduced) {
+    let pTicking = false;
+    const applyParallax = function () {
+      const vh = window.innerHeight;
+      const enabled = window.innerWidth > 920;
+      parallaxEls.forEach(function (el) {
+        if (!enabled) { el.style.transform = ""; return; }
+        const speed = parseFloat(el.getAttribute("data-parallax")) || 0;
+        const rect = el.getBoundingClientRect();
+        if (rect.bottom < -160 || rect.top > vh + 160) return;
+        const center = rect.top + rect.height / 2;
+        const delta = center - vh / 2;
+        const y = Math.max(-110, Math.min(110, delta * (speed / 100)));
+        el.style.transform = "translate3d(0," + y.toFixed(2) + "px,0)";
+      });
+      pTicking = false;
+    };
+    const requestParallax = function () {
+      if (!pTicking) { pTicking = true; requestAnimationFrame(applyParallax); }
+    };
+    window.addEventListener("scroll", requestParallax, { passive: true });
+    window.addEventListener("resize", requestParallax);
+    applyParallax();
+  }
+
+  const heroEl = document.getElementById("hero");
+  if (heroEl && finePointer && !prefersReduced) {
+    const mouseLayers = Array.from(heroEl.querySelectorAll("[data-mouse]"));
+    let targetX = 0, targetY = 0, curX = 0, curY = 0, mouseRaf = null;
+    const renderMouse = function () {
+      curX += (targetX - curX) * 0.09;
+      curY += (targetY - curY) * 0.09;
+      mouseLayers.forEach(function (el) {
+        const depth = parseFloat(el.getAttribute("data-mouse")) || 12;
+        el.style.transform = "translate3d(" + (curX * depth).toFixed(2) + "px," + (curY * depth).toFixed(2) + "px,0)";
+      });
+      if (Math.abs(curX - targetX) > 0.001 || Math.abs(curY - targetY) > 0.001) {
+        mouseRaf = requestAnimationFrame(renderMouse);
+      } else {
+        mouseRaf = null;
+      }
+    };
+    const startMouse = function () {
+      if (!mouseRaf) mouseRaf = requestAnimationFrame(renderMouse);
+    };
+    heroEl.addEventListener("pointermove", function (e) {
+      const r = heroEl.getBoundingClientRect();
+      targetX = (e.clientX - r.left) / r.width - 0.5;
+      targetY = (e.clientY - r.top) / r.height - 0.5;
+      startMouse();
+    });
+    heroEl.addEventListener("pointerleave", function () {
+      targetX = 0; targetY = 0; startMouse();
+    });
+  }
+
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
