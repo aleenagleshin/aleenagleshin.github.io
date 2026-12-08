@@ -19,7 +19,7 @@
     body {
       font-family: "Inter", Arial, sans-serif;
       color: var(--ink);
-      background: #eeeef4;
+      background: #f2efe9;
       line-height: 1.5;
       padding: 2rem 1rem 4rem;
     }
@@ -57,11 +57,13 @@
     .job-top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem; }
     .job-title { font-family: "Sora", sans-serif; font-size: 0.92rem; font-weight: 700; }
     .job-date { font-size: 0.74rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
-    .job-company { font-size: 0.8rem; font-weight: 600; color: var(--accent); margin-bottom: 0.3rem; }
+    .job-company { font-size: 0.8rem; font-weight: 600; color: var(--accent); margin-bottom: 0.2rem; }
+    .job-project { font-size: 0.78rem; font-weight: 600; color: var(--ink); margin-bottom: 0.15rem; }
+    .job-project span { font-weight: 500; color: var(--muted); }
     .job ul { padding-left: 1.05rem; }
     .job li { margin-bottom: 0.18rem; }
     .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
-    .edu-item { border: 1px solid var(--line); border-radius: 8px; padding: 0.6rem 0.75rem; background: #fafaff; }
+    .edu-item { border: 1px solid var(--line); border-radius: 8px; padding: 0.6rem 0.75rem; background: #faf8f3; }
     .edu-item h3 { font-size: 0.82rem; font-weight: 700; }
     .edu-item p { font-size: 0.75rem; color: var(--muted); }
     .edu-item .score { font-size: 0.72rem; color: var(--accent); font-weight: 600; margin-top: 0.15rem; }
@@ -72,7 +74,7 @@
       display: inline-flex; align-items: center; gap: 0.45rem; cursor: pointer;
       font-family: "Sora", sans-serif; font-size: 0.85rem; font-weight: 600;
       padding: 0.75rem 1.2rem; border-radius: 100px; border: none;
-      background: var(--accent); color: #fff; box-shadow: 0 14px 30px -12px rgba(91, 75, 219, 0.8);
+      background: var(--accent); color: #fff; box-shadow: 0 14px 30px -12px rgba(154, 123, 79, 0.7);
       text-decoration: none;
     }
     .print-bar a { background: #fff; color: var(--ink); border: 1px solid var(--line); box-shadow: none; }
@@ -90,7 +92,7 @@
   <div class="page">
     <header class="head">
       <h1>Aleena O G</h1>
-      <p class="role">Software Developer · .NET Developer</p>
+      <p class="role">Software Developer | .NET Developer</p>
       <div class="contact-row">
         <span>+91 99614 44398</span>
         <a href="mailto:ogaleena@gmail.com">ogaleena@gmail.com</a>
@@ -103,32 +105,31 @@
     <section class="section">
       <h2>Summary</h2>
       <p class="summary">
-        .NET Developer with 2+ years of experience developing and maintaining enterprise applications using
-        C#, ASP.NET Core, .NET 6, SQL Server, Dapper, and RESTful APIs. Hands-on experience on a live aviation
-        parts procurement and quoting platform, implementing layered architecture, repository pattern,
-        dependency injection, JWT authentication, and real-time communication using SignalR. Experienced in
-        SQL stored procedure development, external AI API integration, AWS S3, and automated email
-        communications. Familiar with secure application development, database optimization, API testing, and
-        Agile practices. Currently exploring Generative AI and LLM integrations, focused on applying AI within
-        .NET backend systems to build smarter, more efficient applications.
+        .NET Software Developer with nearly 3 years of experience developing, enhancing and maintaining
+        enterprise applications using C#, ASP.NET Core, ASP.NET MVC, .NET 6 and SQL Server. Experienced in
+        industrial valve software for KSB MIL Controls Limited and an aviation parts procurement and quoting
+        platform for Seattle Aviation Solutions. Skilled in RESTful API development, Clean and Layered
+        Architecture, Entity Framework Core, Dapper, LINQ and SQL stored procedures. Hands-on with backend
+        development, database query optimisation, third-party API integrations, AI-powered features and
+        frontend development using Angular. Familiar with enterprise application workflows, debugging, API
+        testing and Agile practices.
       </p>
     </section>
 
     <section class="section">
       <h2>Technical Skills</h2>
       <dl>
-        <div class="skill-group"><dt>Languages</dt><dd>C#, SQL (T-SQL), JavaScript, TypeScript, HTML5, CSS3</dd></div>
-        <div class="skill-group"><dt>Backend</dt><dd>ASP.NET Core 6.0, .NET 6, ASP.NET MVC, .NET Framework, RESTful Web API, Middleware</dd></div>
-        <div class="skill-group"><dt>Database &amp; Data</dt><dd>SQL Server, Stored Procedures, Dapper, Entity Framework Core, ADO.NET, LINQ, Query Optimization</dd></div>
+        <div class="skill-group"><dt>Languages</dt><dd>C#, SQL (T-SQL), JavaScript, TypeScript</dd></div>
+        <div class="skill-group"><dt>Backend</dt><dd>ASP.NET Core, .NET 6, ASP.NET MVC, .NET Framework, RESTful Web API, Middleware</dd></div>
+        <div class="skill-group"><dt>Database &amp; Data</dt><dd>Microsoft SQL Server, SQL Stored Procedures, Dapper, Entity Framework Core, ADO.NET, LINQ, SQL Query Optimisation</dd></div>
         <div class="skill-group"><dt>Architecture</dt><dd>Clean Architecture, Layered &amp; N-Tier, Repository Pattern, Dependency Injection, MVC, OOP</dd></div>
-        <div class="skill-group"><dt>Security &amp; Real-Time</dt><dd>JWT Authentication, SignalR, secure application development</dd></div>
-        <div class="skill-group"><dt>AI &amp; APIs</dt><dd>AI API Integration, External API Integration, REST API Integration</dd></div>
-        <div class="skill-group"><dt>Cloud &amp; Identity</dt><dd>AWS S3, AWS Secrets Manager, Azure Identity</dd></div>
         <div class="skill-group"><dt>Frontend</dt><dd>Angular, React.js, HTML5, CSS3</dd></div>
-        <div class="skill-group"><dt>Email &amp; Docs</dt><dd>Dynamic HTML Email Templates, Mailjet, PDF Generation (IronPDF)</dd></div>
-        <div class="skill-group"><dt>Tools</dt><dd>Visual Studio, Swagger, Postman, Git, GitLab, Azure DevOps</dd></div>
-        <div class="skill-group"><dt>Methodologies</dt><dd>Agile/Scrum, Version Control, Code Reviews, Debugging &amp; Testing</dd></div>
-        <div class="skill-group"><dt>Academic</dt><dd>MERN Stack (MongoDB, Express.js, React.js, Node.js)</dd></div>
+        <div class="skill-group"><dt>API &amp; Integration</dt><dd>REST API Integration, External API Integration, Swagger, Postman</dd></div>
+        <div class="skill-group"><dt>Security &amp; Real-Time</dt><dd>JWT Authentication, SignalR</dd></div>
+        <div class="skill-group"><dt>Cloud</dt><dd>AWS S3, AWS Secrets Manager, Azure Identity</dd></div>
+        <div class="skill-group"><dt>Tools</dt><dd>Visual Studio, Git, GitLab, Azure DevOps</dd></div>
+        <div class="skill-group"><dt>Additional</dt><dd>Mailjet, IronPDF, Dynamic HTML Email Templates, AI API Integration</dd></div>
+        <div class="skill-group"><dt>Methodologies</dt><dd>Agile/Scrum, Code Reviews, Debugging and Testing</dd></div>
       </dl>
     </section>
 
@@ -140,12 +141,18 @@
           <span class="job-title">Software Developer</span>
           <span class="job-date">Jul 2026 — Present</span>
         </div>
-        <p class="job-company">Gl Infotech</p>
+        <p class="job-company">GL Infotech</p>
+        <p class="job-project">Aviation Parts Procurement &amp; Quoting Platform <span>— Seattle Aviation Solutions</span></p>
         <ul>
-          <li>Worked on a live aviation parts procurement and quoting platform built with ASP.NET Core, following a multi-layered architecture (Presentation, Application Services, Repository, and Data) with Repository Pattern and Dependency Injection.</li>
-          <li>Integrated external AI APIs to develop AI-powered RFQ summary and dashboard summary features for enhanced data insights.</li>
-          <li>Designed and customized dynamic HTML email templates for automated client communications.</li>
-          <li>Wrote and optimized SQL Server stored procedures to support business operations, data retrieval, and application requirements.</li>
+          <li>Developing and maintaining application features using C#, ASP.NET Core and Angular for an enterprise aviation platform supporting parts procurement, vendor management, RFQ processing and quotation workflows.</li>
+          <li>Working on backend functionality using a layered architecture to support business requirements and application workflows.</li>
+          <li>Writing and optimising SQL queries and stored procedures for data retrieval, processing and business operations.</li>
+          <li>Using Dapper for database access and efficient data handling.</li>
+          <li>Integrating external AI APIs to develop AI-powered RFQ summary and dashboard summary features.</li>
+          <li>Implementing real-time communication using SignalR.</li>
+          <li>Integrating AWS S3 for application-related file storage.</li>
+          <li>Designing and customising dynamic HTML email templates for automated client communications.</li>
+          <li>Developing and integrating RESTful APIs to support frontend and backend functionality.</li>
         </ul>
       </div>
 
@@ -155,15 +162,18 @@
           <span class="job-date">Apr 2024 — Jul 2026</span>
         </div>
         <p class="job-company">Credencia Enterprise Solutions</p>
+        <p class="job-project">Industrial Valve Software <span>— KSB MIL Controls Limited</span></p>
         <ul>
-          <li>Designed and developed RESTful APIs using ASP.NET Core and C# for enterprise applications.</li>
-          <li>Implemented business logic and data validation using Entity Framework Core and LINQ.</li>
-          <li>Integrated backend services with SQL Server for efficient data management.</li>
-          <li>Developed responsive frontend components using Angular.</li>
-          <li>Managed source code using Git and Azure DevOps with a structured branching strategy.</li>
+          <li>Developed, enhanced and maintained application modules using C#, ASP.NET MVC and ASP.NET Core for an industrial control valve manufacturer.</li>
+          <li>Followed Clean Architecture principles to organise application components and maintain separation of concerns.</li>
+          <li>Developed backend business logic, RESTful APIs and data validation to support application requirements.</li>
+          <li>Worked with Microsoft SQL Server and Entity Framework Core for database operations and data management.</li>
+          <li>Implemented data access and business functionality using LINQ and SQL queries.</li>
+          <li>Developed and enhanced application features based on business requirements.</li>
+          <li>Built responsive frontend components using Angular and integrated them with backend APIs.</li>
+          <li>Managed source code using Git and Azure DevOps, following structured branching practices.</li>
           <li>Created API documentation using Swagger and performed API testing and validation using Postman.</li>
-          <li>Participated in Agile development processes including sprint planning, daily stand-ups, and code reviews.</li>
-          <li>Collaborated with frontend, QA, and product teams to ensure timely feature delivery.</li>
+          <li>Collaborated with frontend developers, QA engineers and product teams in Agile development processes.</li>
         </ul>
       </div>
     </section>
